@@ -175,6 +175,7 @@ export default function App() {
                 layout, with 58 clock faces and 58 battery designs. No ads or trackers.
               </p>
               <p>KabirUI is an individual project, made by Kabir Gagneja.</p>
+              <p>KabirUI is open source.</p>
               <p>
                 Search locally on your phone, use web search by default, or choose a contact with
                 Android’s contact picker.
@@ -195,6 +196,14 @@ export default function App() {
                   rel="noopener noreferrer"
                 >
                   Explore KabirUI <ArrowIcon />
+                </a>
+                <a
+                  className="text-link"
+                  href="https://github.com/kabir-invents/KabirUI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View source on GitHub <ArrowIcon />
                 </a>
               </div>
             </div>
@@ -286,6 +295,13 @@ export default function App() {
               rel="noopener noreferrer"
             >
               @kabir_invents <ArrowIcon />
+            </a>
+            <a
+              href="https://github.com/kabir-invents"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/kabir-invents <ArrowIcon />
             </a>
             <a href="mailto:kabirinvents@kabirinvents.com">kabirinvents@kabirinvents.com</a>
           </div>
