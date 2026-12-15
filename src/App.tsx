@@ -160,7 +160,7 @@ export default function App() {
               />
             </div>
             <div className="project-copy">
-              <p className="project-meta">Android launcher · Version 5.2.0 · Free</p>
+              <p className="project-meta">Android launcher · Version 6.0.0 · Free</p>
               <h3 className="kabirui-title">
                 <img
                   className="kabirui-lockup"
@@ -174,6 +174,7 @@ export default function App() {
                 KabirUI is a privacy-first Android launcher. Choose your wallpapers, widgets and
                 layout, with 58 clock faces and 58 battery designs. No ads or trackers.
               </p>
+              <p>Version 6 improves Quick Search, simplifies setup, and fixes the Weather widget layout.</p>
               <p>KabirUI is an individual project, made by Kabir Gagneja.</p>
               <p>KabirUI is open source.</p>
               <p>
